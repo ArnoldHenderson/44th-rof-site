@@ -38,39 +38,40 @@ pipeline {
             }
         }
 
+        stage('Deploy to VPS') {
+            when {
+                branch 'main'
+            }
 
-    stage('Deploy development') {
-        when {
-            branch 'development'
-        }
-        steps {
-            withCredentials([
-                sshUserPrivateKey(
-                    credentialsId: '44th-rof-site-deploy',
-                    keyFileVariable: 'SSH_KEY',
-                    usernameVariable: 'SSH_USER'
-                )
-            ])
-            {
-            sh '''
-                set -eu
+            steps {
+                withCredentials([
+                    sshUserPrivateKey(
+                        credentialsId: '44th-rof-site-deploy',
+                        keyFileVariable: 'SSH_KEY',
+                        usernameVariable: 'SSH_USER'
+                    )
+                ]) {
+                    sh '''
+                        set -eu
 
-                ssh -i "$SSH_KEY" \
-                    -p 28190 \
-                    -o BatchMode=yes \
-                    -o IdentitiesOnly=yes \
-                    -o StrictHostKeyChecking=yes \
-                    "$SSH_USER@admin.nelson.co.uk" \
-                    "cd /home/adminhendersonnelson/44th-rof-site-dev && \
-                     git fetch origin development && \
-                     git checkout development && \
-                     git merge --ff-only origin/development && \
-                     docker compose -p 44th-rof-site-dev build web && \
-                     docker compose -p 44th-rof-site-dev up -d --no-deps web"
-            '''
+                        ssh \
+                            -i "$SSH_KEY" \
+                            -p 28190 \
+                            -o BatchMode=yes \
+                            -o IdentitiesOnly=yes \
+                            -o StrictHostKeyChecking=yes \
+                            "$SSH_USER@admin.nelson.co.uk" \
+                            "cd /home/adminhendersonnelson/44th-rof-site &&
+                             git fetch origin main &&
+                             git checkout main &&
+                             git reset --hard $GIT_COMMIT &&
+                             docker compose build web &&
+                             docker compose up -d --no-deps web"
+                    '''
+                }
             }
         }
-    }}
+    }
 
     post {
         success {

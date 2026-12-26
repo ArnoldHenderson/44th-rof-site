@@ -1,16 +1,11 @@
 {
   "monday": {
     "event1": {
-      "name": "44th Hosted Cavalry Event",
+      "name": "KRX Naval Battle",
       "timeuk": "19:00"
     },
 
     "event2": {
-      "name": "CSG Hosted Naval Battle",
-      "timeuk": "19:00"
-    },
-
-    "event3": {
       "name": "CSG Hosted Private Linebattle",
       "timeuk": "20:00"
     }
@@ -42,7 +37,7 @@
 
   "thursday": {
     "event1": {
-      "name": "44th Pub Stomp",
+      "name": "63e Private Linebattle",
       "timeuk": "19:00"
     },
 
@@ -54,10 +49,6 @@
 
   "friday": {
     "event1": {
-      "name": "44th Hosted Skirmisher Battle",
-      "timeuk": "19:00"
-    },
-    "event2": {
       "name": "SF Hosted Public Linebattle",
       "timeuk": "20:15"
     }
@@ -65,6 +56,11 @@
 
   "saturday": {
     "event1": {
+      "name": "44th Hosted Skirmisher Battle",
+      "timeuk": "19:00"
+    },
+
+    "event2": {
       "name": "AGS Public Linebattle",
       "timeuk": "20:00"
     }

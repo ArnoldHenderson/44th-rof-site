@@ -35,7 +35,6 @@ export const metadata: Metadata = {
     "44th holdfast",
     "44th regiment",
     "official site",
-    "Holdfast: Nations at War",
     "holdfast nations at war",
     "holdfast",
     "holdfast naw",

@@ -1,6 +1,5 @@
 import EventScheduleEU from "@/data/EventSchedules/event-schedule-eu.json";
 import EventScheduleNA from "@/data/EventSchedules/event-schedule-na.json";
-import EventScheduleOCE from "@/data/EventSchedules/event-schedule-oce.json";
 import type { Schedule } from "@/types/content";
 
 /**
@@ -37,7 +36,6 @@ export default function EventSchedule({
           Events may be canceled or rescheduled. This schedule is subject to
           change.
         </p>
-
         <h3 className="text-3xl underline bold font-ubuntu">
           EU Event Schedule
         </h3>
@@ -56,7 +54,6 @@ export default function EventSchedule({
             </tbody>
           </table>
         </div>
-
         <h3 className="text-3xl underline bold font-ubuntu">
           NA Event Schedule
         </h3>
@@ -75,7 +72,7 @@ export default function EventSchedule({
             </tbody>
           </table>
         </div>
-
+        {/*
         <h3 className="text-3xl underline bold font-ubuntu">
           OCE Event Schedule
         </h3>
@@ -94,6 +91,7 @@ export default function EventSchedule({
             </tbody>
           </table>
         </div>
+      */}
       </div>
     </>
   );
