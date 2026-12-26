@@ -78,9 +78,7 @@ export default function HeroCarousel(): import("react").JSX.Element {
           </p>
           <p>
             We have{" "}
-            <span className="italic underline text-yellow-600">
-              EU, NA and OCE
-            </span>{" "}
+            <span className="italic underline text-yellow-600">EU and NA</span>{" "}
             events for you to dabble in!
           </p>
         </div>
