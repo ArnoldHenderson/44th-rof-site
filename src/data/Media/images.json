@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Example Image 1",
+    "url": "/media/images/regiment_photos/regphoto1.webp",
+    "description": "This is an example image."
+  },
+  {
+    "title": "Example Image 2",
+    "url": "/media/images/regiment_photos/regphoto2.webp",
+    "description": "This is another example image."
+  },
+  {
+    "title": "Example Image 3",
+    "url": "/media/images/regiment_photos/regphoto3.webp",
+    "description": "This is yet another example image."
+  }
+]
