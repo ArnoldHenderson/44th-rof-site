@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Example Video 1",
+    "url": "https://www.youtube.com/watch?v=example-video-1",
+    "description": "This is an example video."
+  },
+  {
+    "title": "Example Video 2",
+    "url": "https://www.youtube.com/watch?v=example-video-2",
+    "description": "This is another example video."
+  },
+  {
+    "title": "Example Video 3",
+    "url": "https://www.youtube.com/watch?v=example-video-3",
+    "description": "This is yet another example video."
+  }
+]

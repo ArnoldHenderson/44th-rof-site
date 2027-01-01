@@ -66,7 +66,7 @@ export function SiteHeader(): import("react").JSX.Element {
       <div className="container mx-auto flex items-center justify-between py-3">
         <div className="flex items-center">
           <Image
-            src="/media/images/branding/logo.svg"
+            src="/media/images/branding/logo_outlined.png"
             alt="44th Regiment of Foot Logo"
             width={64}
             height={64}
@@ -148,7 +148,7 @@ export function SiteFooter(): import("react").JSX.Element {
           <div className="flex-1 flex flex-wrap items-center justify-center gap-x-8 sm:gap-x-16 md:gap-x-32 gap-y-2 mb-2 container mx-auto px-4">
             <div className="flex items-center">
               <Image
-                src="/media/images/branding/logo.svg"
+                src="/media/images/branding/logo_outlined.png"
                 alt="44th Regiment of Foot Logo"
                 className="h-8 w-8 mr-2"
                 width={32}
