@@ -1,9 +1,16 @@
 "use client";
 
 import { useCallback, useId, useState } from "react";
+import Image from "next/image";
 import Modal from "./modal";
 
-type ShowcaseImage = { url: string; title: string; description: string };
+type ShowcaseImage = {
+  url: string;
+  title: string;
+  description: string;
+  width: number;
+  height: number;
+};
 
 export default function ImageShowcase({
   images,
@@ -35,9 +42,12 @@ export default function ImageShowcase({
               aria-label={`View ${image.title} larger`}
               className="mb-4 cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2"
             >
-              <img
+              <Image
                 src={image.url}
                 alt={image.description}
+                width={image.width}
+                height={image.height}
+                sizes="(max-width: 384px) 100vw, 336px"
                 className="h-auto w-full rounded-lg"
               />
             </button>
@@ -55,9 +65,12 @@ export default function ImageShowcase({
           <h2 id={titleId} className="mb-4 pr-8 text-xl font-bold">
             {selectedImage.title}
           </h2>
-          <img
+          <Image
             src={selectedImage.url}
             alt={selectedImage.description}
+            width={selectedImage.width}
+            height={selectedImage.height}
+            sizes="(max-width: 1280px) 100vw, 1232px"
             className="mx-auto max-h-[90vh] w-auto max-w-full rounded-lg object-contain"
           />
           <p className="mt-4">{selectedImage.description}</p>

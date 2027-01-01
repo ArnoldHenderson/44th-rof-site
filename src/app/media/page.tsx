@@ -10,7 +10,7 @@ export default function Media() {
             44th RoF Media Gallery (WIP)
           </h1>
           <p className="mb-6 text-lg">
-            Explore the media gallery from the 44th RoF. Here you'll find photos
+            Explore the media gallery from the 44th RoF. Here you&apos;ll find photos
             and videos capturing the highlights and memorable moments. Click on
             a picture to view it in a larger size.
           </p>
