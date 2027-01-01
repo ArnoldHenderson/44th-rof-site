@@ -12,7 +12,9 @@ export default function ImageShowcase({
   images: ShowcaseImage[];
   className?: string;
 }) {
-  const [selectedImage, setSelectedImage] = useState<ShowcaseImage | null>(null);
+  const [selectedImage, setSelectedImage] = useState<ShowcaseImage | null>(
+    null,
+  );
   const titleId = useId();
   const closeImage = useCallback(() => setSelectedImage(null), []);
 
@@ -44,14 +46,19 @@ export default function ImageShowcase({
         ))}
       </div>
       {selectedImage && (
-        <Modal onClose={closeImage} titleId={titleId} closeLabel="Close image">
+        <Modal
+          onClose={closeImage}
+          titleId={titleId}
+          closeLabel="Close image"
+          size="large"
+        >
           <h2 id={titleId} className="mb-4 pr-8 text-xl font-bold">
             {selectedImage.title}
           </h2>
           <img
             src={selectedImage.url}
             alt={selectedImage.description}
-            className="mx-auto max-h-[70vh] w-auto max-w-full rounded-lg object-contain"
+            className="mx-auto max-h-[90vh] w-auto max-w-full rounded-lg object-contain"
           />
           <p className="mt-4">{selectedImage.description}</p>
         </Modal>

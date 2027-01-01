@@ -1,17 +1,42 @@
 [
   {
-    "title": "Example Image 1",
+    "title": "",
     "url": "/media/images/regiment_photos/regphoto1.webp",
-    "description": "This is an example image."
+    "description": ""
   },
   {
-    "title": "Example Image 2",
+    "title": "",
     "url": "/media/images/regiment_photos/regphoto2.webp",
-    "description": "This is another example image."
+    "description": ""
   },
   {
-    "title": "Example Image 3",
+    "title": "",
     "url": "/media/images/regiment_photos/regphoto3.webp",
-    "description": "This is yet another example image."
+    "description": ""
+  },
+  {
+    "title": "",
+    "url": "/media/images/regiment_photos/regphoto4.webp",
+    "description": ""
+  },
+  {
+    "title": "",
+    "url": "/media/images/regiment_photos/regphoto6.webp",
+    "description": ""
+  },
+  {
+    "title": "",
+    "url": "/media/images/regiment_photos/regphoto7.webp",
+    "description": ""
+  },
+  {
+    "title": "",
+    "url": "/media/images/regiment_photos/regphoto8.webp",
+    "description": ""
+  },
+  {
+    "title": "",
+    "url": "/media/images/regiment_photos/regphoto9.webp",
+    "description": "Taken by DankTrains4476"
   }
 ]

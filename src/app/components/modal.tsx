@@ -16,6 +16,7 @@ type ModalProps = {
   children: import("react").ReactNode;
   titleId: string;
   closeLabel?: string;
+  size?: "default" | "large";
 };
 
 const subscribe = () => () => {};
@@ -25,9 +26,14 @@ export default function Modal({
   children,
   titleId,
   closeLabel = "Close event schedule",
+  size = "default",
 }: ModalProps) {
   const modalRef = useRef<HTMLDivElement>(null);
-  const mounted = useSyncExternalStore(subscribe, () => true, () => false);
+  const mounted = useSyncExternalStore(
+    subscribe,
+    () => true,
+    () => false,
+  );
 
   useEffect(() => {
     if (!mounted) return;
@@ -89,7 +95,9 @@ export default function Modal({
         aria-modal="true"
         aria-labelledby={titleId}
         tabIndex={-1}
-        className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-base bg-(--surface) p-6 text-(--surface-foreground) shadow-lg"
+        className={`relative max-h-[90vh] w-full ${
+          size === "large" ? "max-w-7xl" : "max-w-3xl"
+        } overflow-y-auto rounded-base bg-(--surface) p-6 text-(--surface-foreground) shadow-lg`}
         onMouseDown={(event) => event.stopPropagation()}
       >
         <button
