@@ -79,8 +79,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://44thholdfast.com/media/images/branding/og-image.png",
-        width: 1500,
-        height: 600,
+        width: 1200,
+        height: 630,
         alt: "44th Regiment of Foot OG Image",
       },
     ],
